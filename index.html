@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090a0c">
+<meta name="robots" content="noindex,nofollow">
+<title>АвтоЦентр69 — автосервис в Твери | Ремонт и обслуживание автомобилей</title>
+<meta name="description" content="АвтоЦентр69 в Твери — диагностика, техническое обслуживание, ремонт двигателя, АКПП и ходовой части. Услуги, цены и запись на ремонт.">
+<link rel="icon" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preload" as="image" href="assets/cover.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"АвтоЦентр69","telephone":"+79806416348","address":{"@type":"PostalAddress","streetAddress":"улица Бакунина, 8","addressLocality":"Тверь","addressCountry":"RU"},"hasMap":"https://yandex.ru/maps/org/181855892544"}
+</script>
+<script defer src="data/services.js"></script>
+<script defer src="data/promos.js"></script>
+<script defer src="data/stories.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#services">Перейти к услугам</a>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><img src="assets/logo.png" width="44" height="44" alt="">АвтоЦентр69</a>
+ <nav id="nav" aria-label="По сайту">
+  <a href="services.html">Услуги</a><a href="#offers" class="saleLink" hidden>Акции</a><a href="#works">Наши работы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+ </nav>
+ <a class="barPhone" href="tel:+79806416348"><i data-icon="phone"></i>+7 980 641-63-48</a>
+ <a class="btn small" href="#booking">Записаться<i data-icon="up"></i></a>
+ <button class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main>
+<section class="hero">
+ <div class="photo" aria-hidden="true"><img src="assets/cover.jpg" width="1000" height="544" fetchpriority="high" alt=""></div>
+ <div class="wrap lead">
+  <div class="kicker"><i data-icon="pin"></i> Автосервис в Твери</div>
+  <h1>Ваш автомобиль <span>в надёжных руках</span></h1>
+  <p>Диагностика, обслуживание и ремонт автомобилей. От планового ТО до ремонта двигателя и коробки передач.</p>
+  <div class="actions"><a class="btn" href="#booking"><i data-icon="calendar"></i>Записаться на ремонт</a><a class="btn outline" href="#services">Услуги и цены<i data-icon="down"></i></a></div>
+  <a class="rating" href="https://yandex.ru/maps/org/181855892544/reviews/" target="_blank" rel="noopener"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>161 оценка в Яндекс Картах</span><i data-icon="up"></i></a>
+ </div>
+</section>
+<section class="wrap block" id="services">
+ <div class="heading"><h2>Услуги и цены</h2><label class="search"><i data-icon="search"></i><input id="query" aria-label="Поиск услуг" type="search" placeholder="Найти услугу" maxlength="80"></label></div>
+ <div class="filters" role="group" aria-label="Категории услуг"></div>
+ <div id="results" class="services" aria-live="polite"></div>
+ <a href="services.html" class="btn outline wide" id="full">Все услуги и цены<i data-icon="right"></i></a>
+</section>
+<section class="wrap block" id="offers" hidden><h2>Акции</h2><div class="grid" id="promos"></div></section>
+<section class="wrap block" id="works"><h2>Наши работы</h2><div class="grid" id="cases"></div></section>
+<section class="band"><div class="wrap block" id="advantages"><h2>Почему выбирают АвтоЦентр69</h2><div class="grid perks"></div><p class="extra">Сварочные работы <span>·</span> Антикоррозийная обработка <span>·</span> Пескоструйная обработка <span>·</span> Установка фаркопов</p></div></section>
+<section class="wrap block" id="reviews">
+ <div class="heading"><h2>Нам доверяют автомобили</h2><div class="controls"><button aria-label="Предыдущий отзыв" data-dir="-1"><i data-icon="left"></i></button><button aria-label="Следующий отзыв" data-dir="1"><i data-icon="right"></i></button></div></div>
+ <div class="rail" tabindex="0" aria-label="Отзывы клиентов" role="region"></div><div class="dots"></div>
+ <div class="reviewEnd"><span><strong>5,0 ★</strong> &nbsp; 161 оценка · 150 отзывов</span><a class="link" href="https://yandex.ru/maps/org/181855892544/reviews/" rel="noopener" target="_blank">Все отзывы на Яндекс Картах<i data-icon="up"></i></a></div>
+</section>
+<section class="band" id="booking"><div class="wrap block split">
+ <div><h2>Запишитесь на обслуживание</h2><p>Расскажите, что случилось с автомобилем. Согласуйте время с мастером в чате или по телефону.</p><a class="phone" href="tel:+79806416348"><i data-icon="phone"></i>+7 980 641-63-48</a></div>
+ <form id="request">
+  <label>Имя *<input name="name" autocomplete="given-name" required maxlength="60" placeholder="Ваше имя"></label>
+  <label>Телефон *<input name="phone" type="tel" autocomplete="tel" required maxlength="22" inputmode="tel" placeholder="+7 (___) ___-__-__"></label>
+  <label class="row">Марка и модель автомобиля<input name="car" maxlength="90" placeholder="Например, Ford Focus"></label>
+  <label class="row">Услуга<select name="service"><option value="">Нужна консультация</option></select></label>
+  <label class="row" id="promoField" hidden>Акция<select name="promo"></select></label>
+  <label class="row">Комментарий<textarea name="comment" rows="3" maxlength="600" placeholder="Что нужно проверить или отремонтировать?"></textarea></label>
+  <label class="trap" aria-hidden="true">Оставьте пустым<input name="website" autocomplete="off" tabindex="-1"></label>
+  <label class="row agree"><input type="checkbox" required name="consent"><span>Соглашаюсь на <button type="button" class="plain" id="privacy">обработку персональных данных</button> для записи в АвтоЦентр69.</span></label>
+  <div class="row" id="notice" role="status"></div>
+  <button class="btn row" type="submit">Подготовить заявку<i data-icon="right"></i></button>
+  <small class="row" id="hint">Проверьте текст и отправьте его в выбранном мессенджере.</small>
+ </form>
+</div></section>
+<section class="wrap block split" id="contacts">
+ <div><h2>Контакты</h2><h3>АвтоЦентр69</h3><address>Россия, Тверь, улица Бакунина, 8</address><p>Ежедневно с 10:00 до 22:00</p>
+  <div class="actions"><a class="btn" href="tel:+79806416348"><i data-icon="phone"></i>Позвонить</a><a class="btn outline" href="https://t.me/+79806416348" rel="noopener" target="_blank"><i data-icon="send"></i>Написать</a></div>
+  <a class="link route" href="https://yandex.ru/maps/?rtext=~56.857023%2C35.876306&amp;ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D181855892544&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут<i data-icon="up"></i></a>
+ </div>
+ <iframe title="АвтоЦентр69 на Яндекс Картах" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=35.876306%2C56.857023&amp;z=16&amp;mode=search&amp;oid=181855892544&amp;ol=biz" allowfullscreen></iframe>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img loading="lazy" src="assets/logo.png" alt="" width="34" height="34">АвтоЦентр69</a><a class="link" href="#top">Наверх<i data-icon="back"></i></a></div></footer>
+<dialog aria-labelledby="modalHeading"><div class="modal"><button class="close" aria-label="Закрыть" autofocus><i data-icon="close"></i></button><div id="detail"></div></div></dialog>
+</body></html>
