@@ -7,7 +7,7 @@ try {
   const page=await browser.newPage({viewport:{width,height:844},reducedMotion:'reduce'});
   page.setDefaultTimeout(5000);
   page.on('pageerror',err=>errors.push(err.message));
-  await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8080/')?route.continue():route.abort());
+  await page.route('**/*',route=>/^(http:\/\/127\.0\.0\.1:8080|https:\/\/fonts\.(googleapis|gstatic)\.com)\//.test(route.request().url())?route.continue():route.abort());
   await page.goto('http://127.0.0.1:8080/',{waitUntil:'domcontentloaded'});
   const check=async()=>{
    let delta=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
@@ -15,6 +15,11 @@ try {
    assert.equal(await page.locator('h1').count(),1);
   };
   await check();
+  if([390,1440].includes(width) && process.env.LAYOUT_PREVIEW){
+    await page.evaluate(()=>document.fonts.ready);
+    const shot=await page.screenshot({type:'jpeg',quality:68});
+    for(const chunk of shot.toString('base64').match(/.{1,4096}/g)) console.log('preview'+width+' '+chunk);
+  }
   assert.equal(await page.locator('.service').count(),6);
   assert.equal(await page.locator('.review').count(),6);
   assert.equal(await page.locator('.story').count(),3);

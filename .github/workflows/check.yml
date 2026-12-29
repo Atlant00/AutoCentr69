@@ -10,10 +10,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - run: npm install --ignore-scripts --no-save playwright-core@1.55.0
       - run: |
           python3 -m http.server 8080 --bind 127.0.0.1 &
-          node tests/demo.mjs
+          LAYOUT_PREVIEW=1 node tests/demo.mjs
+      - name: Проверить опубликованные страницы
+        run: |
+          for address in index.html services.html main.js style.css assets/cover.jpg assets/logo.png; do
+            curl --fail --retry 2 --max-time 15 -sS -o /dev/null -w "%{http_code} %{url_effective}\\n" "https://atlant00.github.io/AutoCentr69/$address"
+          done
