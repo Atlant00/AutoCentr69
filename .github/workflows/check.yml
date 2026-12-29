@@ -1,0 +1,19 @@
+name: Проверка демоверсии
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-save playwright-core@1.55.0
+      - run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 &
+          node tests/demo.mjs
